@@ -96,7 +96,7 @@ pip install mp-api pymatgen matminer xgboost scikit-learn pandas numpy tqdm
 
 ## Configuration
 
-Edit the config block at the top of `paas4bat.py`:
+Edit the config block at the top of `Python_script.py`:
 
 ```python
 API_KEY    = "YOUR_MP_API_KEY"   # Get free key at materialsproject.org
@@ -114,7 +114,7 @@ Get your free Materials Project API key at [materialsproject.org](https://materi
 ## Usage
 
 ```bash
-python paas4bat.py
+python Python_script.py
 ```
 
 
@@ -144,10 +144,10 @@ STEP 2 — Featurization with matminer (Magpie)
 
 | File | Description |
 |------|-------------|
-| `Top5.csv` | Top-5 ranked candidates with all predicted properties |
-| `Materials_Screened.csv` | Full dataset with ML predictions and filter flags for all materials |
+| `top5_candidates.csv` | Top-5 ranked candidates with all predicted properties (included here as `Top_5.csv`) |
+| `all_screened.csv` | Full dataset with ML predictions and filter flags for all materials (included here as `Materials_Screened.csv`) |
 
-### `top5_candidates.csv` columns
+### `top5_candidates.csv` (`Top_5.csv`) columns
 
 | Column 		| Description |
 |--------		|-------------|
